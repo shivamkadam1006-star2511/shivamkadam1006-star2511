@@ -69,6 +69,22 @@ Bank management project focused on basic banking operations.
 🔗 [View Project](https://github.com/shivamkadam1006-star2511/Bank-Management-System-ATM)
 
 
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shivamkadam1006-star2511&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shivamkadam1006-star2511&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 📈 My Coding Journey
+
+I am consistently working to improve my programming skills, build projects, and explore new technologies.
+
+
+
 ## 📚 Current Learning Goals
 
 - Strengthen Python programming fundamentals
