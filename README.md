@@ -1,16 +1,79 @@
-## Hi there 👋
 
-<!--
-**shivamkadam1006-star2511/shivamkadam1006-star2511** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Shivam Kadam 👋
 
-Here are some ideas to get you started:
+### Aspiring AI/ML Engineer | Python Developer | CSE Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a Computer Science and Engineering student interested in software development, Artificial Intelligence, and Machine Learning.
+
+I enjoy learning new technologies, solving programming problems, and building practical projects.
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Computer Science & Engineering Student
+- 🐍 Learning Python and Java
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 💡 Interested in Mathematics, ML, and Deep Learning
+- 🚀 Currently improving my development skills through projects
+- 🎯 Long-term Goal: Become an AI/ML Engineer
+
+---
+
+## 🛠️ Technologies & Skills
+
+### Programming Languages
+- Python
+- Java
+
+### Currently Learning
+- SQL
+- Data Structures & Algorithms
+- Git and GitHub
+- NumPy and Pandas
+- Machine Learning
+
+### Areas of Interest
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Software Development
+- Problem Solving
+
+---
+
+## 🚀 My Projects
+
+### 1. ZyphoraAI
+An AI-powered student assistant project under development.
+
+### 2. Employee Management System
+A Java-based project for managing employee records.
+
+### 3. Bank Management System
+A project focused on basic banking management operations.
+
+---
+
+## 📚 Current Learning Goals
+
+- Strengthen Python programming fundamentals
+- Improve logical thinking and problem-solving
+- Learn Data Structures and Algorithms
+- Build practical AI/ML applications
+- Understand Mathematics for Machine Learning
+- Contribute to real-world projects
+
+---
+
+## 🌐 Connect With Me
+
+- GitHub: [My GitHub Profile](https://github.com/shivamkadam1006-star2511)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+**Always Learning | Always Building | Always Improving**
