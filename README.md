@@ -52,18 +52,22 @@ I enjoy learning new technologies, solving programming problems, and building pr
 
 ---
 
+
 ## 🚀 My Projects
 
 ### 1. ZyphoraAI
-An AI-powered student assistant project under development.
+AI-powered student assistant project currently under development.
 
 ### 2. Employee Management System
-A Java-based project for managing employee records.
+Java-based employee management application.
+
+🔗 [View Project](https://github.com/shivamkadam1006-star2511/Employee-Management-System1)
 
 ### 3. Bank Management System
-A project focused on basic banking management operations.
+Bank management project focused on basic banking operations.
 
----
+🔗 [View Project](https://github.com/shivamkadam1006-star2511/Bank-Management-System-ATM)
+
 
 ## 📚 Current Learning Goals
 
